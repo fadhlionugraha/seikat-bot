@@ -5,5 +5,3 @@ node_modules/
 backups/
 *.sql
 *.sql.gz
-test-supabase.js
-test-service.js
